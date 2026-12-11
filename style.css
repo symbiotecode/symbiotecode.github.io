@@ -1,8 +1,7 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #f5ec00;
-background-image: linear-gradient(45deg, #f5ec00 3%, #a67b01 99%, #ffffff 100%);
+    background: #ffffff url(https://img.photos/u/prwhoga.jpg) center center/cover no-repeat padding-box fixed;
 }
 
 .navbar {
