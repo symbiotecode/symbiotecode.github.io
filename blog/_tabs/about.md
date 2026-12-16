@@ -4,6 +4,8 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-> Add Markdown syntax content to file `_tabs/about.md`{: .filepath } and it will show up on this page.
-{: .prompt-tip }
-Hi, I'm SymbioteCode. I write about web dev, games, and whatever I'm tinkering with.
+## What I write about
+- Web dev
+- Games
+
+Find me on [GitHub](https://github.com/symbiotecode).
